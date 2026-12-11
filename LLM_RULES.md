@@ -1,6 +1,6 @@
 # LLM_RULES.md — general rules
 
-Version: v1.1.0
+Version: v1.2.0
 
 These rules apply to **all LLM-assisted work** in every project that
 imports this file. They are mandatory and override default LLM
@@ -109,7 +109,7 @@ Read in full when writing code: functional idioms, the comment policy.
 ### Stack rules — `stacks/<stack>.md`
 Read the file of every stack the task touches. The project's
 `LLM/LLM_PROJECT.md` §Stacks lists which apply (`rust`, `swift`,
-`flutter`, `apple`, `nix_just`).
+`kotlin`, `flutter`, `apple`, `nix_just`).
 
 ### Version control — `LLM_GENERAL/LLM_JJ_PLAYBOOKS.md`
 The basics are in the ways of working (imported above). Read the

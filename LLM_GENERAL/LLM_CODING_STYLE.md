@@ -5,7 +5,8 @@ the functional-first principles (§1), what production code must not
 contain (§2) and the comment policy (§3). Read it in full before
 writing code. The constructs that realise the rules in one language
 live in the stack modules (`stacks/rust.md`, `stacks/swift.md`,
-`stacks/flutter.md`); read the module of every language you generate.
+`stacks/kotlin.md`, `stacks/flutter.md`); read the module of every
+language you generate.
 For layer-specific patterns (domain method signatures, boundary async
 rules, view / widget conventions, generator usage) see the project's
 `LLM/LLM_AREA_PATTERNS.md`. When in doubt between two phrasings, match
@@ -17,11 +18,13 @@ the target file's neighborhood.
   (§1.R Rust constructs, keyed to the rules; §2.R the forbidden list).
 - **Mandatory read when generating Swift code**: §1 + `stacks/swift.md`
   (§1.S Swift constructs, keyed to the rules; §2.S the forbidden list).
+- **Mandatory read when generating Kotlin code**: §1 + `stacks/kotlin.md`
+  (§1.K Kotlin constructs, keyed to the rules; §2.K the forbidden list).
 - **Mandatory read when generating Dart code**: §1 + `stacks/flutter.md`
   (§1.D Dart constructs, keyed to the rules).
 
 Duplication between §1 and the per-language sections is intentional: §1
-states the rule once with a small example; §1.R / §1.S / §1.D list
+states the rule once with a small example; §1.R / §1.S / §1.K / §1.D list
 every language-specific construct that realises it, so you can scan one
 language without cross-referencing.
 
@@ -187,7 +190,8 @@ taste call; pick one and stay consistent within a file.
 
 Production code contains no construct that aborts instead of returning
 an error. Each stack module lists its language's constructs and the
-replacement for each (`stacks/rust.md` §2.R, `stacks/swift.md` §2.S);
+replacement for each (`stacks/rust.md` §2.R, `stacks/swift.md` §2.S,
+`stacks/kotlin.md` §2.K);
 the classes are the same everywhere:
 
 - unwrapping that traps on absence or failure — propagate, or return a
